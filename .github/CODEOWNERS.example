@@ -1,0 +1,21 @@
+# Replace placeholders with real collaborator usernames, then save as CODEOWNERS.
+/mobile/lib/screens/admin/ @MEMBER_ADMIN
+/functions/src/admin.js @MEMBER_ADMIN
+/mobile/lib/screens/auth/ @MEMBER_CUSTOMER
+/mobile/lib/screens/home/ @MEMBER_CUSTOMER
+/mobile/lib/screens/categories/ @MEMBER_CUSTOMER
+/mobile/lib/screens/products/ @MEMBER_CUSTOMER
+/mobile/lib/screens/cart/ @MEMBER_CUSTOMER
+/mobile/lib/screens/checkout/ @MEMBER_CUSTOMER
+/mobile/lib/screens/tracking/ @MEMBER_CUSTOMER
+/mobile/lib/screens/wishlist/ @MEMBER_CUSTOMER
+/mobile/lib/screens/profile/ @MEMBER_CUSTOMER
+/functions/src/customer.js @MEMBER_CUSTOMER
+/mobile/lib/screens/ai_assistant/ @MEMBER_AI
+/mobile/lib/screens/recipe/ @MEMBER_AI
+/mobile/lib/screens/budget/ @MEMBER_AI
+/mobile/lib/providers/ai_provider.dart @MEMBER_AI
+/mobile/lib/widgets/ai_result_card.dart @MEMBER_AI
+/functions/src/ai.js @MEMBER_AI
+/functions/src/common.js @MEMBER_ADMIN @MEMBER_CUSTOMER @MEMBER_AI
+/firestore.rules @MEMBER_ADMIN @MEMBER_CUSTOMER @MEMBER_AI

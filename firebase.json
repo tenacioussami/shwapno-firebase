@@ -1,0 +1,6 @@
+{
+ "functions":{"source":"functions","runtime":"nodejs22","ignore":["node_modules","test","scripts","firebase-debug.log","*.local"]},
+ "firestore":{"rules":"firestore.rules","indexes":"firestore.indexes.json"},
+ "hosting":{"public":"mobile/build/web","ignore":["firebase.json","**/.*","**/node_modules/**"],"rewrites":[{"source":"/api/**","function":{"functionId":"api","region":"asia-south1"}},{"source":"**","destination":"/index.html"}]},
+ "emulators":{"auth":{"port":9099},"firestore":{"port":8085},"functions":{"port":5001},"hosting":{"port":5000},"ui":{"enabled":true,"port":4000},"singleProjectMode":true}
+}

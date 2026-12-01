@@ -1,0 +1,462 @@
+[
+  {
+    "id": "apple",
+    "name": "Fresh red apples",
+    "category": "Fruits",
+    "price": 320,
+    "unit": "1 kg",
+    "discount": 10,
+    "stock": 100,
+    "rating": 4.4,
+    "popularity": 100,
+    "image": "assets/products/apple.jpg",
+    "description": "Fresh red apples, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "banana",
+    "name": "Sagor banana",
+    "category": "Fruits",
+    "price": 120,
+    "unit": "12 pcs",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.5,
+    "popularity": 99,
+    "image": "assets/products/banana.jpg",
+    "description": "Sagor banana, carefully selected for your everyday kitchen. Pack size: 12 pcs. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "orange",
+    "name": "Sweet oranges",
+    "category": "Fruits",
+    "price": 280,
+    "unit": "1 kg",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.6,
+    "popularity": 98,
+    "image": "assets/products/orange.jpg",
+    "description": "Sweet oranges, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "tomato",
+    "name": "Fresh tomatoes",
+    "category": "Vegetables",
+    "price": 80,
+    "unit": "1 kg",
+    "discount": 15,
+    "stock": 100,
+    "rating": 4.7,
+    "popularity": 97,
+    "image": "assets/products/tomato.jpg",
+    "description": "Fresh tomatoes, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "potato",
+    "name": "Premium potatoes",
+    "category": "Vegetables",
+    "price": 60,
+    "unit": "1 kg",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.8,
+    "popularity": 96,
+    "image": "assets/products/potato.jpg",
+    "description": "Premium potatoes, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "onion",
+    "name": "Red onions",
+    "category": "Vegetables",
+    "price": 100,
+    "unit": "1 kg",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.4,
+    "popularity": 95,
+    "image": "assets/products/onion.jpg",
+    "description": "Red onions, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "spinach",
+    "name": "Fresh spinach",
+    "category": "Vegetables",
+    "price": 40,
+    "unit": "1 bunch",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.5,
+    "popularity": 94,
+    "image": "assets/products/spinach.jpg",
+    "description": "Fresh spinach, carefully selected for your everyday kitchen. Pack size: 1 bunch. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "name": "Miniket rice",
+    "category": "Pantry",
+    "price": 360,
+    "unit": "5 kg",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.6,
+    "popularity": 93,
+    "image": "assets/products/rice.jpg",
+    "description": "Miniket rice, carefully selected for your everyday kitchen. Pack size: 5 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "lentils",
+    "name": "Dried chickpeas",
+    "category": "Pantry",
+    "price": 140,
+    "unit": "1 kg",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.7,
+    "popularity": 92,
+    "image": "assets/products/lentils.jpg",
+    "description": "Dried chickpeas, selected for your everyday kitchen. Pack size: 1 kg. Photos, prices and reviews are illustrative.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "oil",
+    "name": "Soybean cooking oil",
+    "category": "Pantry",
+    "price": 190,
+    "unit": "1 litre",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.8,
+    "popularity": 91,
+    "image": "assets/products/oil.jpg",
+    "description": "Soybean cooking oil, carefully selected for your everyday kitchen. Pack size: 1 litre. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "salt",
+    "name": "Iodized salt",
+    "category": "Pantry",
+    "price": 42,
+    "unit": "1 kg",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.4,
+    "popularity": 90,
+    "image": "assets/products/salt.jpg",
+    "description": "Iodized salt, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "milk",
+    "name": "Fresh pasteurized milk",
+    "category": "Dairy & Eggs",
+    "price": 100,
+    "unit": "1 litre",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.5,
+    "popularity": 89,
+    "image": "assets/products/milk.jpg",
+    "description": "Fresh pasteurized milk, carefully selected for your everyday kitchen. Pack size: 1 litre. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "eggs",
+    "name": "Farm fresh eggs",
+    "category": "Dairy & Eggs",
+    "price": 150,
+    "unit": "12 pcs",
+    "discount": 10,
+    "stock": 100,
+    "rating": 4.6,
+    "popularity": 88,
+    "image": "assets/products/eggs.jpg",
+    "description": "Farm fresh eggs, carefully selected for your everyday kitchen. Pack size: 12 pcs. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "yogurt",
+    "name": "Fruit yogurt",
+    "category": "Dairy & Eggs",
+    "price": 120,
+    "unit": "500 g",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.7,
+    "popularity": 87,
+    "image": "assets/products/yogurt.jpg",
+    "description": "Fruit yogurt, selected for your everyday kitchen. Pack size: 500 g. Photos, prices and reviews are illustrative.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "chicken",
+    "name": "Fresh broiler chicken",
+    "category": "Meat & Fish",
+    "price": 250,
+    "unit": "1 kg",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.8,
+    "popularity": 86,
+    "image": "assets/products/chicken.jpg",
+    "description": "Fresh broiler chicken, carefully selected for your everyday kitchen. Pack size: 1 kg. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "fish",
+    "name": "Fresh whole fish",
+    "category": "Meat & Fish",
+    "price": 340,
+    "unit": "1 kg",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.4,
+    "popularity": 85,
+    "image": "assets/products/fish.jpg",
+    "description": "Fresh whole fish, selected for your everyday kitchen. Pack size: 1 kg. Photos, prices and reviews are illustrative.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "bread",
+    "name": "Artisan bread",
+    "category": "Bakery",
+    "price": 90,
+    "unit": "400 g",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.5,
+    "popularity": 84,
+    "image": "assets/products/bread.jpg",
+    "description": "Artisan bread, selected for your everyday kitchen. Pack size: 400 g. Photos, prices and reviews are illustrative.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "croissant",
+    "name": "Butter croissant",
+    "category": "Bakery",
+    "price": 140,
+    "unit": "2 pcs",
+    "discount": 10,
+    "stock": 100,
+    "rating": 4.6,
+    "popularity": 83,
+    "image": "assets/products/croissant.jpg",
+    "description": "Butter croissant, carefully selected for your everyday kitchen. Pack size: 2 pcs. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "biscuits",
+    "name": "Butter cookies",
+    "category": "Snacks",
+    "price": 110,
+    "unit": "250 g",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.7,
+    "popularity": 82,
+    "image": "assets/products/biscuits.jpg",
+    "description": "Butter cookies, carefully selected for your everyday kitchen. Pack size: 250 g. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "almonds",
+    "name": "Natural almonds",
+    "category": "Snacks",
+    "price": 280,
+    "unit": "200 g",
+    "discount": 10,
+    "stock": 100,
+    "rating": 4.8,
+    "popularity": 81,
+    "image": "assets/products/almonds.jpg",
+    "description": "Natural almonds, carefully selected for your everyday kitchen. Pack size: 200 g. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "name": "Bangladesh black tea",
+    "category": "Beverages",
+    "price": 230,
+    "unit": "200 g",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.4,
+    "popularity": 80,
+    "image": "assets/products/tea.jpg",
+    "description": "Bangladesh black tea, carefully selected for your everyday kitchen. Pack size: 200 g. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "juice",
+    "name": "Fresh orange juice",
+    "category": "Beverages",
+    "price": 150,
+    "unit": "1 litre",
+    "discount": 5,
+    "stock": 100,
+    "rating": 4.5,
+    "popularity": 79,
+    "image": "assets/products/juice.jpg",
+    "description": "Fresh orange juice, carefully selected for your everyday kitchen. Pack size: 1 litre. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  },
+  {
+    "id": "soap",
+    "name": "Gentle hand soap",
+    "category": "Household",
+    "price": 85,
+    "unit": "100 g",
+    "discount": 0,
+    "stock": 100,
+    "rating": 4.6,
+    "popularity": 78,
+    "image": "assets/products/soap.jpg",
+    "description": "Gentle hand soap, carefully selected for your everyday kitchen. Pack size: 100 g. Store as directed on the label and wash fresh produce before use.",
+    "reviews": [
+      {
+        "name": "Sample customer",
+        "rating": 5,
+        "text": "Fresh quality and convenient packaging. Illustrative review."
+      }
+    ]
+  }
+]
